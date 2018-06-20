@@ -11,15 +11,15 @@ fedback appreciated.
 
 Usage:
 
- # Just do a dry run to exercise some code
- python concord.py
+` # Just do a dry run to exercise some code`
+ `python concord.py`
 
- # Listen to a Concord panel connect to /dev/cu.usbserial
- python concord.py /dev/cu.usbserial
+ `# Listen to a Concord panel connect to /dev/cu.usbserial`
+ `python concord.py /dev/cu.usbserial`
 
- # Send some fake messages as if we were a Concord panel, using /dev/cu.usbserial
- # Useful for testing the receiving code over a null-model cable
- python concord.py /dev/cu.usbserial tx
+ `# Send some fake messages as if we were a Concord panel, using /dev/cu.usbserial`
+ `# Useful for testing the receiving code over a null-model cable`
+ `python concord.py /dev/cu.usbserial tx`
 
 
 RELEASES
